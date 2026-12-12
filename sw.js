@@ -1,5 +1,5 @@
 // Lưu bản sao để dùng offline. Khi sửa index.html hoặc data.js, tăng số phiên bản dưới đây.
-const CACHE = 'vivalue-v2.3-ui-2026-12-12';
+const CACHE = 'vivalue-v2.3-festive-2026-12-12';
 const FILES = ['./', 'index.html', 'data.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/logo-mark.png'];
 
 self.addEventListener('install', e => {
